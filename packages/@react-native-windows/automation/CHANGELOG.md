@@ -1,8 +1,18 @@
 # Change Log - @react-native-windows/automation
 
-<!-- This log was last generated on Thu, 19 Nov 2026 22:06:44 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 16 Dec 2026 18:38:33 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 0.0.0-canary.1067
+
+Wed, 16 Dec 2026 18:38:33 GMT
+
+### Changes
+
+- Update to TypeScript 6 (30809111+acoates-ms@users.noreply.github.com)
+- Bump @react-native-windows/automation-channel to v0.0.0-canary.1067
+- Bump @react-native-windows/find-dotnet-tools to v0.0.0-canary.5
 
 ## 0.0.0-canary.1066
 

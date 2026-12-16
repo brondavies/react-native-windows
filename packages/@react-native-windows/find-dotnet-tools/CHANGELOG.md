@@ -1,8 +1,16 @@
 # Change Log - @react-native-windows/find-dotnet-tools
 
-<!-- This log was last generated on Wed, 04 Nov 2026 19:50:01 GMT and should not be manually modified. -->
+<!-- This log was last generated on Wed, 16 Dec 2026 18:38:33 GMT and should not be manually modified. -->
 
 <!-- Start content -->
+
+## 0.0.0-canary.5
+
+Wed, 16 Dec 2026 18:38:33 GMT
+
+### Changes
+
+- Update to TypeScript 6 (30809111+acoates-ms@users.noreply.github.com)
 
 ## 0.0.0-canary.4
 
